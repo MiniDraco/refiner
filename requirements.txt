@@ -1,0 +1,9 @@
+# Core engine
+pymeshlab        # Screened Poisson, isotropic remesh, tri->quad (bundled MeshLab)
+numpy
+
+# Sample generation + preview (optional, but used by make_sample.py / preview.py)
+matplotlib
+
+# scikit-image is only needed for the experimental marching-cubes fallback
+# scikit-image
